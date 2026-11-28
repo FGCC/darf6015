@@ -2,7 +2,7 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 
 const datePublished = "2023-05-14T00:00:00Z";
-const dateModified = "2026-08-16T21:39:00Z";
+const dateModified = "2026-08-16T21:32:00Z";
 ---
 <BaseLayout 
 	title="Gerar DARF 6015: Planilha IR Day Trade e Swing Trade"
@@ -98,7 +98,7 @@ const dateModified = "2026-08-16T21:39:00Z";
   <li><strong>Ações, Opções, BDRs e ETFs</strong>.</li>
   <li><strong>Fundos Imobiliários (FIIs)</strong>.</li>
   <li><strong>Mercado Futuro:</strong> Contratos de Dólar e Índice.</li>
-  <li><strong>Operações:</strong> Comuns e Day Trade.</li>
+  <li><strong>Operações:</strong> Swing Trade e Day Trade.</li>
 </ul>
 
 <p><strong>Vantagens da planilha:</strong></p>
@@ -217,7 +217,7 @@ const dateModified = "2026-08-16T21:39:00Z";
 <dl>
   <dt><b>Posso gerar um único DARF para pagar dentro daquele mês o somatório de todos os lucros com a venda de várias ações, ou tenho que gerar um DARF para cada venda de ação individualmente?</b></dt>
   <dd>
-    <p>Gera um único DARF, considerando o resultado mensal. A apuração deve ser feita sempre levando em consideração o conjunto de operações finalizadas no mês. Aplica 15% sobre o resultado, se positivo, da soma de todos os lucros e prejuízos obtidos no mês com operações comuns. E 20% sobre o resultado das operações day trade.</p>
+    <p>Gera um único DARF, considerando o resultado mensal. A apuração deve ser feita sempre levando em consideração o conjunto de operações finalizadas no mês. Aplica 15% sobre o resultado, se positivo, da soma de todos os lucros e prejuízos obtidos no mês com operações swing trade. E 20% sobre o resultado das operações day trade.</p>
   </dd>
 
   <dt><b>Em fevereiro tive lucro em venda de ações, opções e FII. Posso pagar tudo em um único DARF 6015 ou tem que ser separado?</b></dt>
@@ -237,7 +237,7 @@ const dateModified = "2026-08-16T21:39:00Z";
 
   <dt><b>No caso das opções, devo fazer a apuração do IR relativamente a cada operação individualizada ou devo somar o lucro de todas as operações encerradas no mês e fazer um DARF único sobre todo o lucro?</b></dt>
   <dd>
-    <p>O cálculo do IR sempre deve ser feito considerando o resultado do conjunto de operações encerradas no mês de apuração (separando é claro as operações comuns e operações day trade). No final vai gerar apenas um DARF para o mês de apuração.</p>
+    <p>O cálculo do IR sempre deve ser feito considerando o resultado do conjunto de operações encerradas no mês de apuração (separando é claro as operações swing trade e operações day trade). No final vai gerar apenas um DARF para o mês de apuração.</p>
   </dd>
 
   <dt><b>Estou realizando operações desde março de 2025, swing trade e alguns poucos foram day trade. Mas não emiti nenhum DARF. Como faço para regularizar?</b></dt>
@@ -281,11 +281,11 @@ O cálculo do limite de R$ 20 mil deve ser feito <strong>por CPF</strong>, soman
 <h2 id="como-compensar-prejuizos-bolsa-valores">Como compensar prejuízos na bolsa de valores?</h2>
 
 <p>
-  Os prejuízos devem ser utilizados para abater lucros ocorridos no mesmo mês de apuração ou em operações de meses subsequentes do mesmo tipo de operação (normal ou day trade). Caso tenha imposto a pagar pendente de algum mês, não poderá usar um prejuízo futuro para compensá-lo. Outro ponto muito importante é que os prejuízos devem ser utilizados para abater do lucro, e não do valor do DARF a pagar — por exemplo, se você possui um prejuízo acumulado de R$ 1 mil de meses anteriores, e no mês atual ganha R$ 3 mil, você irá calcular o IR sobre a base de R$ 2 mil.
+  Os prejuízos devem ser utilizados para abater lucros ocorridos no mesmo mês de apuração ou em operações de meses subsequentes do mesmo tipo de operação (swing trade ou day trade). Caso tenha imposto a pagar pendente de algum mês, não poderá usar um prejuízo futuro para compensá-lo. Outro ponto muito importante é que os prejuízos devem ser utilizados para abater do lucro, e não do valor do DARF a pagar — por exemplo, se você possui um prejuízo acumulado de R$ 1 mil de meses anteriores, e no mês atual ganha R$ 3 mil, você irá calcular o IR sobre a base de R$ 2 mil.
 </p>
 
 <p>
-  O investidor precisa estar antenado ao fato de só poder compensar prejuízos entre operações de mesma espécie (normal com normal e day trade com day trade). Dentro dessa mesma modalidade, os resultados de ações, ETFs, BDRs, opções e contratos do mercado futuro (como mini-índice e mini-dólar) podem ser abatidos entre si. Ou seja, é permitido compensar prejuízos e lucros cruzados entre esses diferentes mercados no day trade, assim como ocorre de forma correspondente nas operações normais.
+  O investidor precisa estar antenado ao fato de só poder compensar prejuízos entre operações de mesma espécie (swing trade com swing trade e day trade com day trade). Dentro dessa mesma modalidade, os resultados de ações, ETFs, BDRs, opções e contratos do mercado futuro (como mini-índice e mini-dólar) podem ser abatidos entre si. Ou seja, é permitido compensar prejuízos e lucros cruzados entre esses diferentes mercados no day trade, assim como ocorre de forma correspondente nas operações normais.
 </p>
 
 </section>
@@ -295,7 +295,7 @@ O cálculo do limite de R$ 20 mil deve ser feito <strong>por CPF</strong>, soman
 <h2 id="aliquota-imposto-renda-variavel">Qual a alíquota do imposto de renda variável?</h2>
 
 <p>
-  A alíquota é de 15% para operações comuns e 20% para operações de day trade. Essas taxas são as mesmas para ações, opções, ETFs, BDRs, e mercado futuro. A única exceção refere-se às ações, que contam com isenção em operações comuns caso o total das vendas no mês não ultrapasse R$ 20 mil. Após aplicar a alíquota sobre o lucro mensal, deve-se calcular o valor do DARF para o pagamento do tributo, conforme o seguinte exemplo de cálculo:
+  A alíquota é de 15% para operações swing trade e 20% para operações de day trade. Essas taxas são as mesmas para ações, opções, ETFs, BDRs, e mercado futuro. A única exceção refere-se às ações, que contam com isenção em operações swing trade caso o total das vendas no mês não ultrapasse R$ 20 mil. Após aplicar a alíquota sobre o lucro mensal, deve-se calcular o valor do DARF para o pagamento do tributo, conforme o seguinte exemplo de cálculo:
 </p>
 
 
@@ -308,7 +308,7 @@ O cálculo do limite de R$ 20 mil deve ser feito <strong>por CPF</strong>, soman
        decoding="async">
 </figure>
 
-<p>Vale destacar também que a tributação dos FIIs difere daquela aplicada às ações: a alíquota de IR sobre o ganho de capital é fixada em 20%, independentemente do tipo de operação: normal ou day trade. Além disso, eventuais prejuízos só podem ser compensados com lucros da mesma categoria (outros FIIs).</p>
+<p>Vale destacar também que a tributação dos FIIs difere daquela aplicada às ações: a alíquota de IR sobre o ganho de capital é fixada em 20%, independentemente do tipo de operação: swing trade ou day trade. Além disso, eventuais prejuízos só podem ser compensados com lucros da mesma categoria (outros FIIs).</p>
 
 </section>
 
@@ -338,7 +338,7 @@ O cálculo do limite de R$ 20 mil deve ser feito <strong>por CPF</strong>, soman
 <p>Após calcular o lucro ou prejuízo líquido das operações realizadas no mês, o investidor deve separá-las por modalidade:</p>
 
 <ul>
-    <li><strong>Operações Comuns (Normais):</strong> A compra e a venda de um mesmo ativo realizadas em dias diferentes.</li>
+    <li><strong>Operações Comuns (Swing Trade):</strong> A compra e a venda de um mesmo ativo realizadas em dias diferentes.</li>
     <li><strong>Operações Day Trade:</strong> Compra e venda (ou venda e compra) de um mesmo ativo, realizadas no mesmo pregão e na mesma corretora. Vale lembrar que vender um ativo que você já tem em carteira e recomprá-lo no mesmo dia é considerado day trade.</li>
 </ul>
 
@@ -349,7 +349,7 @@ O cálculo do limite de R$ 20 mil deve ser feito <strong>por CPF</strong>, soman
 <ul>
     <li><strong>No Day Trade:</strong> Se você realizou três operações no mês, o resultado final será a <strong>soma de todos os resultados</strong> (lucros e prejuízos) dessas operações. Havendo lucro no total do mês, a alíquota de IR é de <strong>20%</strong>. Em caso de prejuízo, o valor poderá ser utilizado para compensar lucros de Day Trade em meses seguintes.</li>
     
-    <li><strong>Nas Operações Comuns:</strong> A lógica é a mesma. O resultado mensal é o <strong>total das operações</strong> encerradas no período. Sobre o lucro líquido, aplica-se a alíquota de <strong>15%</strong>. Se houver prejuízo, este poderá ser usado para compensar lucros da mesma categoria (operações comuns) nos meses seguintes.</li>
+    <li><strong>Nas Operações Swing Trade:</strong> A lógica é a mesma. O resultado mensal é o <strong>total das operações</strong> encerradas no período. Sobre o lucro líquido, aplica-se a alíquota de <strong>15%</strong>. Se houver prejuízo, este poderá ser usado para compensar lucros da mesma categoria (Swing Trade) nos meses seguintes.</li>
 </ul>
 
 </section>
@@ -368,7 +368,7 @@ O cálculo do limite de R$ 20 mil deve ser feito <strong>por CPF</strong>, soman
   </li>
   
   <li>
-    Se houver compra e venda das opções, o cálculo do lucro ou prejuízo fica idêntico ao de uma operação com ações, e será considerada uma operação normal se a compra e venda ocorrerem em dias diferentes e uma operação day trade se a compra e venda ocorrerem no mesmo dia.
+    Se houver compra e venda das opções, o cálculo do lucro ou prejuízo fica idêntico ao de uma operação com ações, e será considerada uma operação swing trade se a compra e venda ocorrerem em dias diferentes e uma operação day trade se a compra e venda ocorrerem no mesmo dia.
   </li>
 </ul>
 
@@ -413,9 +413,9 @@ O cálculo do limite de R$ 20 mil deve ser feito <strong>por CPF</strong>, soman
 <p>A base de cálculo e a alíquota variam conforme a modalidade da operação:</p>
 
 <ul>
-    <li><b>Operações Comuns:</b> Retenção de <b>0,005%</b> sobre o <b>valor total da venda</b>, independentemente de haver lucro ou prejuízo.
+    <li><b>Operações Swing Trade:</b> Retenção de <b>0,005%</b> sobre o <b>valor total da venda</b>, independentemente de haver lucro ou prejuízo.
         <ul>
-            <li><i>Nota:</i> Nas operações comuns com ações, a cobrança só é efetivada se o acumulado mensal de IRRF ultrapassar R$ 1,00.</li>
+            <li><i>Nota:</i> Nas operações swing trade com ações, a cobrança só é efetivada se o acumulado mensal de IRRF ultrapassar R$ 1,00.</li>
         </ul>
     </li>
     <li><b>Day Trade:</b> Retenção de <b>1%</b> sobre o <b>lucro líquido</b> obtido no conjunto de operações do dia.
@@ -429,7 +429,7 @@ O cálculo do limite de R$ 20 mil deve ser feito <strong>por CPF</strong>, soman
 <ul>
     <li><b>Abatimento:</b> O valor retido pode ser utilizado para abater o saldo de IR a pagar na DARF 6015 do mês de apuração ou em meses seguintes.</li>
     <li><b>Prazo:</b> Essa compensação pode ser realizada apenas até o final do mês de dezembro do ano-calendário em que ocorreu a retenção.</li>
-    <li><b>Alíquotas Finais:</b> O IRRF é apenas uma fração do imposto real, que é de <b>15% sobre o lucro em operações comuns</b> e <b>20% em Day Trade</b>.</li>
+    <li><b>Alíquotas Finais:</b> O IRRF é apenas uma fração do imposto real, que é de <b>15% sobre o lucro em operações Swing Trade</b> e <b>20% em Day Trade</b>.</li>
 </ul>
 
 </section>
