@@ -419,3 +419,45 @@ ul.lista-compacta {
     display: none;
   }
 }
+
+.box-planilha {
+  margin: 1.5rem 0;
+  padding: 1.1rem 1.2rem;
+  background-color: #f4f8f5;
+  border: 1px solid #cbd5e1;
+  border-left: 4px solid #15803d;
+  border-radius: 8px;
+  color: #1e293b;
+}
+
+.box-planilha-titulo {
+  margin: 0 0 0.45rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: #0f172a;
+}
+
+.box-planilha-texto {
+  margin: 0 0 0.9rem;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #334155;
+}
+
+.box-planilha-botao {
+  display: inline-block;
+  padding: 0.6rem 1rem;
+  background-color: #15803d;
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.box-planilha-botao:hover,
+.box-planilha-botao:focus-visible {
+  background-color: #166534;
+}
