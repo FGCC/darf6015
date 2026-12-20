@@ -461,3 +461,66 @@ ul.lista-compacta {
 .box-planilha-botao:focus-visible {
   background-color: #166534;
 }
+
+.comparativo-ir {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+.tabela-ir {
+  --cor: #0a2f8f;
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.tabela-ir--day { --cor: #0b6b57; }
+
+.tabela-ir caption {
+  caption-side: top;
+  text-align: left;
+  padding: 1rem 1.25rem;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #fff;
+  background: var(--cor);
+  border-radius: 12px 12px 0 0;
+}
+
+.tabela-ir th,
+.tabela-ir td {
+  padding: 0.9rem 1.25rem;
+  text-align: left;
+  border-top: 1px solid #e2e8f0;
+  vertical-align: middle;
+}
+
+.tabela-ir th {
+  width: 42%;
+  font-weight: 700;
+  color: var(--cor);
+  background: #f8fafc;
+}
+
+.tabela-ir th small {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.tabela-ir td { color: #1e293b; }
+
+.tabela-ir tr:last-child td {
+  background: #f1f5f9;
+}
+
+@media (max-width: 700px) {
+  .comparativo-ir { grid-template-columns: 1fr; }
+}
