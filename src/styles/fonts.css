@@ -127,18 +127,21 @@ p {
   margin: 16px 0; /* Equivalente exato a 12pt */
 }
 
-/* O SEGREDO: Reduz o atraso de 2.340ms e substitui o <hr> */
 section {
-  border-bottom: 1px solid #94a3b8;
-  padding-bottom: 12px;
-  margin-bottom: 12px;
-  content-visibility: auto; 
+  border-bottom: 1px solid #d4d4d8;
+  padding-bottom: 24px;
+  margin-bottom: 24px;
+  content-visibility: auto;
   contain: content;
 }
 
-/* Garante que a primeira seção (onde está o parágrafo lento) apareça sem filtros */
 section:first-of-type {
   content-visibility: visible;
+}
+
+section:last-of-type {
+  border-bottom: 0;
+  margin-bottom: 0;
 }
 
 h2 {
