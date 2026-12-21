@@ -301,8 +301,8 @@ strong {
 
 /* Estilo para o box de destaque */
 .box-calculo {
-  background-color: #ffffff;
-  padding: 1rem 1.25rem;
+  background-color: #f8f9fa;
+  padding: 0.9rem 1.15rem;
   border-radius: 0.25rem;
   margin: 1.5rem 0;
   border: 1px solid #d1d5db;
@@ -320,7 +320,7 @@ strong {
   display: inline-block;
   margin-top: 0.6rem;
   padding: 0.4rem 0.65rem;
-  background-color: #f4f4f5;
+  background-color: #e5e7eb;
   border-radius: 0.25rem;
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   font-size: 1rem;
