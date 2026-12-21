@@ -301,27 +301,31 @@ strong {
 
 /* Estilo para o box de destaque */
 .box-calculo {
-  background-color: #f3f4f6;
-  padding: 1.25rem;
-  border-radius: 0.75rem;
+  background-color: #ffffff;
+  padding: 1rem 1.25rem;
+  border-radius: 0.25rem;
   margin: 1.5rem 0;
-  border: 1px solid #e5e7eb;
+  border: 1px solid #d1d5db;
+  border-left: 4px solid #141414;
 }
 
 .box-calculo p {
   margin: 0;
-  color: #374151;
-  line-height: 1.6;
+  color: #1f2937;
+  line-height: 1.5;
 }
 
 /* Estilo para a linha da fórmula */
 .formula {
-  display: block;
-  margin-top: 0.8rem;
+  display: inline-block;
+  margin-top: 0.6rem;
+  padding: 0.4rem 0.65rem;
+  background-color: #f4f4f5;
+  border-radius: 0.25rem;
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  font-size: 1.1rem;
+  font-size: 1rem;
   font-weight: 600;
-  color: #1e40af; /* Um azul escuro para dar contraste no cinza */
+  color: #141414;
 }
 
 /* Ajusta o espaçamento apenas das listas de venda */
