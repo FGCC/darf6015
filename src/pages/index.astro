@@ -106,7 +106,7 @@ const dateModified = "2026-08-16T21:32:00Z";
 
 <section>
 
-<h2 id="como-preencher-darf-6015">Código do DARF para day trade e swing trade: o que é o 6015</h2>
+<h2 id="como-preencher-darf-6015">DARF day trade e swing trade: entenda o código 6015</h2>
 
 <p>
   Quem investe na bolsa de valores precisa estar atento à necessidade de recolhimento mensal de imposto de renda em caso de apuração de lucros. Após realizar o cálculo, uma maneira bem fácil de gerar o DARF (Documento de Arrecadação de Receitas Federais) para pagamento é pelo SicalcWeb da Receita Federal. 
@@ -115,6 +115,65 @@ const dateModified = "2026-08-16T21:32:00Z";
 <p>
   Cada tipo de imposto tem um código diferente que identifica qual tipo de arrecadação está sendo realizada. No caso do imposto sobre ganhos líquidos em renda variável, <b>o DARF código 6015 serve para recolher IR sobre ganhos de day trade e operações comuns (swing trade)</b>. Embora as alíquotas de imposto sejam diferentes, o documento de arrecadação é unificado sob este código.
 </p>
+
+</section>
+
+<section>
+
+<h2 id="aliquota-imposto-renda-variavel">Qual a alíquota de imposto de renda em day trade e swing trade?</h2>
+
+<p>
+  A alíquota é de 15% para operações swing trade e 20% para operações de day trade. Essas taxas são as mesmas para ações, opções, ETFs, BDRs, e mercado futuro. A única exceção refere-se às ações, que contam com isenção em operações swing trade caso o total das vendas no mês não ultrapasse R$ 20 mil, conforme previsto na <a href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033compilado.htm" target="_blank" rel="noopener noreferrer">Lei nº 11.033/2004</a>. Após aplicar a alíquota sobre o lucro mensal, deve-se calcular o valor do DARF para o pagamento do tributo, conforme o seguinte exemplo de cálculo:
+</p>
+
+
+<div class="comparativo-ir">
+
+  <table class="tabela-ir tabela-ir--swing">
+    <caption>DARF Swing Trade</caption>
+    <tbody>
+      <tr>
+        <th scope="row">Lucro</th>
+        <td>R$ 953,42</td>
+      </tr>
+      <tr>
+        <th scope="row">IRRF <small>(Imposto Retido na Fonte)</small></th>
+        <td>R$ 1,30</td>
+      </tr>
+      <tr>
+        <th scope="row">Imposto</th>
+        <td>R$ 953,42 x 15% = R$ 143,01</td>
+      </tr>
+      <tr>
+        <th scope="row">Valor do DARF</th>
+        <td>R$ 143,01 - IRRF = <strong>R$ 141,71</strong></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <table class="tabela-ir tabela-ir--day">
+    <caption>DARF Day Trade</caption>
+    <tbody>
+      <tr>
+        <th scope="row">Lucro</th>
+        <td>R$ 957,25</td>
+      </tr>
+      <tr>
+        <th scope="row">IRRF <small>(Imposto Retido na Fonte)</small></th>
+        <td>R$ 9,57</td>
+      </tr>
+      <tr>
+        <th scope="row">Imposto</th>
+        <td>R$ 957,25 x 20% = R$ 191,45</td>
+      </tr>
+      <tr>
+        <th scope="row">Valor do DARF</th>
+        <td>R$ 191,45 - IRRF = <strong>R$ 181,88</strong></td>
+      </tr>
+    </tbody>
+  </table>
+
+</div>
 
 </section>
 
@@ -225,65 +284,6 @@ O cálculo do limite de R$ 20 mil deve ser feito <strong>por CPF</strong>, soman
 <p>
   O investidor precisa estar antenado ao fato de só poder compensar prejuízos entre operações de mesma espécie (swing trade com swing trade e day trade com day trade). Dentro dessa mesma modalidade, os resultados de ações, ETFs, BDRs, opções e contratos do mercado futuro (como mini-índice e mini-dólar) podem ser abatidos entre si. Ou seja, é permitido compensar prejuízos e lucros cruzados entre esses diferentes mercados no day trade, assim como ocorre de forma correspondente nas operações swing trade.
 </p>
-
-</section>
-
-<section>
-
-<h2 id="aliquota-imposto-renda-variavel">Qual a alíquota de imposto de renda em day trade e swing trade?</h2>
-
-<p>
-  A alíquota é de 15% para operações swing trade e 20% para operações de day trade. Essas taxas são as mesmas para ações, opções, ETFs, BDRs, e mercado futuro. A única exceção refere-se às ações, que contam com isenção em operações swing trade caso o total das vendas no mês não ultrapasse R$ 20 mil, conforme previsto na <a href="https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11033compilado.htm" target="_blank" rel="noopener noreferrer">Lei nº 11.033/2004</a>. Após aplicar a alíquota sobre o lucro mensal, deve-se calcular o valor do DARF para o pagamento do tributo, conforme o seguinte exemplo de cálculo:
-</p>
-
-
-<div class="comparativo-ir">
-
-  <table class="tabela-ir tabela-ir--swing">
-    <caption>DARF Swing Trade</caption>
-    <tbody>
-      <tr>
-        <th scope="row">Lucro</th>
-        <td>R$ 953,42</td>
-      </tr>
-      <tr>
-        <th scope="row">IRRF <small>(Imposto Retido na Fonte)</small></th>
-        <td>R$ 1,30</td>
-      </tr>
-      <tr>
-        <th scope="row">Imposto</th>
-        <td>R$ 953,42 x 15% = R$ 143,01</td>
-      </tr>
-      <tr>
-        <th scope="row">Valor do DARF</th>
-        <td>R$ 143,01 - IRRF = <strong>R$ 141,71</strong></td>
-      </tr>
-    </tbody>
-  </table>
-
-  <table class="tabela-ir tabela-ir--day">
-    <caption>DARF Day Trade</caption>
-    <tbody>
-      <tr>
-        <th scope="row">Lucro</th>
-        <td>R$ 957,25</td>
-      </tr>
-      <tr>
-        <th scope="row">IRRF <small>(Imposto Retido na Fonte)</small></th>
-        <td>R$ 9,57</td>
-      </tr>
-      <tr>
-        <th scope="row">Imposto</th>
-        <td>R$ 957,25 x 20% = R$ 191,45</td>
-      </tr>
-      <tr>
-        <th scope="row">Valor do DARF</th>
-        <td>R$ 191,45 - IRRF = <strong>R$ 181,88</strong></td>
-      </tr>
-    </tbody>
-  </table>
-
-</div>
 
 </section>
 
