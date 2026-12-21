@@ -154,12 +154,13 @@ h2 {
 }
 
 h3 {
-  font-size: 1.17em;
+  font-size: 1.15em;
   line-height: 1.35;
-  margin: 16px 0;
-  background-color: #141414;
-  padding: 2px 4px;
-  color: white
+  margin: 28px 0 12px;
+  padding: 0 0 6px;
+  color: #141414;
+  background: none;
+  border-bottom: 2px solid #141414;
 }
 
 /* --- ADICIONE ESTE BLOCO LOGO ABAIXO PARA CONTROLAR O CELULAR --- */
