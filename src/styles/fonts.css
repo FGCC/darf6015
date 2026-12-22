@@ -43,20 +43,35 @@ header {
 nav {
   max-width: 1100px;
   margin: auto;
-  display: flex;
-  gap: 24px;
 }
 
-nav a {
+.menu summary {
+  cursor: pointer;
+  list-style: none;
+  width: fit-content;
+  padding: 14px 16px;
+  color: #fff;
+  font-weight: 600;
+}
+.menu summary::-webkit-details-marker { display: none; }
+.menu summary:hover { color: #ebd161; }
+
+.menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 8px;
+}
+
+.menu a {
+  display: block;
+  padding: 10px 16px;
   color: #fff;
   text-decoration: none;
   font-weight: 500;
+  transition: color 0.2s ease-in-out;
 }
 
-nav a:hover {
-  color: #ebd161; /* Muda a cor para amarelo ao passar o mouse */
-  transition: color 0.2s ease-in-out; /* Deixa a mudança de cor suave */
-}
+.menu a:hover { color: #ebd161; }
 
 main {
   max-width: 1100px;
