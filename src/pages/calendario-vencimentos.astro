@@ -71,7 +71,7 @@ const dateModified = "2026-12-22T12:00:00-03:00";
 <p>A pessoa física paga o IR sobre ganhos em renda variável com o <a href="/">DARF 6015</a>. O vencimento é o último dia útil do mês seguinte ao do ganho.</p>
 
 <h2>Ganhos de 2026</h2>
-<table>
+<table class="tabela-venc">
 <thead><tr><th>Mês do ganho</th><th>Pagar até</th></tr></thead>
 <tbody>
 <tr><td>Janeiro</td><td>27/02/2026</td></tr>
@@ -90,7 +90,7 @@ const dateModified = "2026-12-22T12:00:00-03:00";
 </table>
 
 <h2>Ganhos de 2027</h2>
-<table>
+<table class="tabela-venc">
 <thead><tr><th>Mês do ganho</th><th>Pagar até</th></tr></thead>
 <tbody>
 <tr><td>Janeiro</td><td>26/02/2027</td></tr>
@@ -107,6 +107,20 @@ const dateModified = "2026-12-22T12:00:00-03:00";
 <tr><td>Dezembro</td><td>31/01/2028</td></tr>
 </tbody>
 </table>
+
+<h2>Como funciona o prazo</h2>
+<p>O imposto é apurado mês a mês. O que você ganha em um mês deve ser pago até o último dia útil do mês seguinte. Por exemplo, o imposto sobre ganhos de março de 2027 vence em 30/04/2027.</p>
+<p>A data que conta para a apuração é a da operação na bolsa, e não a da entrega da declaração anual.</p>
+
+<h2>E se o último dia do mês não for útil?</h2>
+<p>O vencimento é antecipado para o dia útil anterior. Em 2027, o imposto dos ganhos de setembro vence em 29/10, porque os dias 30 e 31 de outubro caem no fim de semana.</p>
+<p>Em dezembro, o dia 31 não tem expediente bancário. Por isso o prazo cai em 30/12 ou antes.</p>
+
+<h2>O que acontece se eu pagar atrasado?</h2>
+<p>Há multa de 0,33% por dia de atraso, limitada a 20%, e juros com base na taxa Selic. O ideal é emitir uma nova guia já com os acréscimos atualizados.</p>
+
+<h2>E se o imposto for menor que R$ 10?</h2>
+<p>Não é possível recolher DARF abaixo de R$ 10. Guarde o valor e some ao imposto do mesmo código nos meses seguintes. Quando o total chegar a R$ 10, pague dentro do prazo desse último mês.</p>
 
 <p><small>Atualizado em 22/12/2026. Datas consideram fins de semana e feriados bancários nacionais. Confira a Agenda Tributária da Receita Federal.</small></p>
 
