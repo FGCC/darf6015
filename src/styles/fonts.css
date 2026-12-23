@@ -612,4 +612,8 @@ table.tabela-onde td:last-child { font-weight: 400; }
   .tabela-pm tr { display: grid; grid-template-columns: 1fr auto; column-gap: 12px; padding: 12px 14px; border-bottom: 1px solid #e8e9ec; }
   .tabela-pm td { padding: 0; }
   .tabela-pm tbody td { border: 0; }
-  .tabela-pm tbody td:nth-child(2) { grid-row: 2; grid-column:
+  .tabela-pm tbody td:nth-child(2) { grid-row: 2; grid-column: 1 / -1; color: #555a66; font-size: .9em; }
+  .tabela-pm tbody td:last-child { grid-row: 1; grid-column: 2; font-weight: 600; }
+  .tabela-pm tfoot tr { background: #e4e4e7; border: 0; }
+  .tabela-pm tfoot td:nth-child(2) { display: none; }
+}
