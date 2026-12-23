@@ -73,31 +73,35 @@ const dateModified = "2026-12-23T12:00:00-03:00";
   <p>No custo entram o valor da compra, a corretagem e as taxas da B3.</p>
 
   <h2>Compras em datas diferentes</h2>
-  <table>
-    <thead><tr><th>Operação</th><th>Cálculo</th><th>Custo</th></tr></thead>
+    <table class="tabela-pm">
+    <thead><tr><th scope="col">Operação</th><th scope="col">Cálculo</th><th scope="col">Custo</th></tr></thead>
     <tbody>
       <tr><td>Compra de 100 ações</td><td>100 × R$ 20 + R$ 2 de taxas</td><td>R$ 2.002</td></tr>
       <tr><td>Compra de 200 ações</td><td>200 × R$ 26 + R$ 4 de taxas</td><td>R$ 5.204</td></tr>
-      <tr><td><strong>Total: 300 ações</strong></td><td></td><td><strong>R$ 7.206</strong></td></tr>
+      <tr><td>Compra de 100 ações</td><td>100 × R$ 30 + R$ 3 de taxas</td><td>R$ 3.003</td></tr>
+      <tr><td>Compra de 100 ações</td><td>100 × R$ 21 + R$ 1 de taxas</td><td>R$ 2.101</td></tr>
     </tbody>
+    <tfoot>
+      <tr><td>Total: 500 ações</td><td></td><td>R$ 12.310</td></tr>
+    </tfoot>
   </table>
-  <p>O preço médio é R$ 7.206 ÷ 300 = <strong>R$ 24,02</strong>.</p>
+  <p>O preço médio é R$ 12.310 ÷ 500 = <strong>R$ 24,62</strong>.</p>
 
   <h2>A venda muda o preço médio?</h2>
   <p>Não. Se você vender 100 ações a R$ 30, com R$ 3 de taxas, o lucro será:</p>
-  <p>R$ 3.000 − R$ 3 − R$ 2.402 = <strong>R$ 595</strong></p>
-  <p>Restam 200 ações com o mesmo preço médio de R$ 24,02.</p>
+  <p>R$ 3.000 − R$ 3 − R$ 2.462 = <strong>R$ 535</strong></p>
+  <p>Restam 400 ações com o mesmo preço médio de R$ 24,62.</p>
 
   <h2>Desdobramento e grupamento</h2>
-  <p>A quantidade muda, mas o custo total continua igual. Em um desdobramento de 1 para 2, suas 200 ações viram 400, e o preço médio cai para R$ 12,01.</p>
+  <p>A quantidade muda, mas o custo total continua igual. Em um desdobramento de 1 para 2, suas 400 ações viram 800, e o preço médio cai para R$ 12,31.</p>
   <p>No grupamento ocorre o contrário: a quantidade diminui e o preço médio sobe.</p>
 
   <h2>Bonificação</h2>
-  <p>As novas ações entram pelo custo informado pela empresa. Continuando o exemplo, com bonificação de 10% sobre 400 ações, você recebe 40. Se o custo informado for de R$ 5 cada, serão mais R$ 200.</p>
-  <p>O novo preço médio é R$ 5.004 ÷ 440 = <strong>R$ 11,37</strong>.</p>
+  <p>As novas ações entram pelo custo informado pela empresa. Continuando o exemplo, com bonificação de 10% sobre 800 ações, você recebe 80. Se o custo informado for de R$ 5 cada, serão mais R$ 400.</p>
+  <p>O novo preço médio é R$ 10.248 ÷ 880 = <strong>R$ 11,65</strong>.</p>
 
   <h2>Subscrição</h2>
-  <p>As ações subscritas entram pelo valor pago. Ao subscrever 50 ações a R$ 10, o preço médio passa a ser R$ 5.504 ÷ 490 = <strong>R$ 11,23</strong>.</p>
+  <p>As ações subscritas entram pelo valor pago. Ao subscrever 50 ações a R$ 10, o preço médio passa a ser R$ 10.748 ÷ 930 = <strong>R$ 11,56</strong>.</p>
 
   <h2>Cuidados no cálculo</h2>
   <ul>
